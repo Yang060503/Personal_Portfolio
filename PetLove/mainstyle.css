@@ -1,0 +1,238 @@
+body {
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: white;
+}
+
+/* Navbar styles */
+.navbar {
+    color: black;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: orange;
+    padding: 15px 30px;
+}
+
+.logo img {
+    width: 300px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: black;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.search-box {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 5px;
+    width: 200px;
+}
+
+.cart-icon {
+    width: 30px;
+    height: 30px;
+}
+
+.login-link {
+    text-decoration: none;
+    font-weight: bold;
+    color: black;
+}
+
+/* Featured food section */
+.featured-food {
+    padding: 40px 30px;
+    background-color: #fff;
+}
+
+.featured-food h1 {
+    font-size: 2em;
+    margin-bottom: 30px;
+    text-align: center;
+    color: #333;
+}
+
+.category-row {
+    margin-bottom: 40px;
+}
+
+.category-row h2 {
+    font-size: 1.5em;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.dog-section, .cat-section {
+    border: 2px solid #e67e22;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: #fffaf2;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 20px;
+}
+
+.product-card {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 10px;
+    background-color: white;
+    text-align: center;
+    transition: box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.product-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: contain;
+    border-radius: 5px;
+}
+
+.see-more {
+    text-align: right;
+    margin-top: 10px;
+}
+
+.see-more a {
+    font-size: 14px;
+    font-weight: bold;
+    color: #e67e22;
+    text-decoration: none;
+}
+
+.see-more a:hover {
+    text-decoration: underline;
+}
+
+/* Our aim section */
+.our-aim {
+    background-color: #fef5e7;
+    padding: 50px 30px;
+    text-align: center;
+}
+
+.aim-container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.our-aim h2 {
+    font-size: 2em;
+    color: #e67e22;
+    margin-bottom: 20px;
+}
+
+.our-aim p {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #555;
+}
+
+/* Footer styles */
+footer {
+    background-color: #f2f2f2;
+    padding: 20px;
+    text-align: center;
+}
+
+.footer-link {
+    margin-top: 10px;
+}
+
+.footer-link a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: #333;
+    font-size: 14px;
+}
+
+.footer-link a:hover {
+    text-decoration: underline;
+}
+
+/* Contact Us page styles */
+.contact-container {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+.contact-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.contact-form {
+    background-color: #fffaf2;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+}
+
+.form-group textarea {
+    height: 150px;
+}
+
+.submit-btn {
+    background-color: #e67e22;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.contact-info {
+    margin-top: 30px;
+    text-align: center;
+}
+
+.error-message {
+    color: red;
+    font-size: 14px;
+    margin-top: 5px;
+}

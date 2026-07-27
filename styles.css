@@ -1,0 +1,186 @@
+ * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+ 
+ body {
+  background: whitesmoke;
+  background-size: 400% 400%;
+  font-family: Segoe UI, sans-serif;
+  color: black;
+  line-height: 1.6;
+}
+
+
+.sidebar{
+  width: 220px;
+  background: black;
+  color: white;
+  padding: 30px 20px;
+  position: fixed;
+  height: 100vh;
+}
+
+.sidebar h2{
+  font-size:22px;
+  margin-bottom:30px;
+  border-bottom:2px solid orange;
+  padding-bottom: 10px;
+}
+
+.sidebar nav a{
+  display: block;
+  color: white;
+  text-decoration: none;
+  margin-bottom: 20px;
+  font-size: 18px;
+  transition: color 0.3s;
+}
+
+.sidebar nav a:hover{
+  color:orange;
+}
+
+main{
+  margin-left: 240px;
+  padding:40px;
+  flex: 1;
+  background: whitesmoke;
+}
+
+
+section {
+  margin-bottom: 80px;
+}
+
+
+
+h1 {
+  font-size: 26px;
+  color: white;
+  margin-bottom: 20px;
+  border-bottom: 2px solid orange;
+  padding-bottom: 8px;
+
+
+}
+
+
+
+.content{
+  display:flex;
+  gap:20px;
+  align-items: center;
+}
+
+.about-me {
+  text-align: left;
+  margin-top: 50px;
+}
+
+.profile-pic {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid black;
+  margin-bottom: 15px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.profile-pic:hover{
+  transform: scale(1.1);
+}
+
+ul{
+  list-style: square;
+  padding-left: 20px;
+}
+
+.project {
+  background: white;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  border: 2px solid black;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.project a {
+  color: orange;
+  text-decoration: none;
+}
+
+.project a:hover {
+  text-decoration: underline;
+}
+
+footer {
+  background: black;
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+  margin-top: 40px;
+  font-size: 14px;
+  border-top: 1px solid whitesmoke;
+}
+
+html{
+  scroll-behavior: smooth;
+}
+
+
+#backToTop {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background: black;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 50px;
+  cursor: pointer;
+  display: none;
+  font-size: 20px;
+  transition: background 0.5s ease;
+}
+
+#backToTop:hover{
+  background: darkorange;
+}
+
+@media (max-width: auto){
+  nav ul{
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .about-me{
+    flex-direction: column;
+    text-align: left;
+  }
+
+  h1{
+    font-size:24px;
+  }
+
+  h2{
+    font-size: 22px;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
